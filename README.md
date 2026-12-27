@@ -1,4 +1,3 @@
-# 나리도서관 좌석 관리 서비스 테스트
 
 도서관 좌석 상태를 AI 카메라로 감지하고, 짐만 두고 오래 비운 자리를 빈 자리로 만들고 해당 좌석의 물품을
 관리자가 보관해 학생에게 안내하는 서비스입니다.
@@ -23,8 +22,10 @@
 - 테스트 이름의 ID(`TC-Seat-01` 등)는 엑셀의 ID와 같습니다.
 
 ## 실행 결과
-
-[8 passed 화면 캡처]
+1. API 테스트
+<img width="922" height="286" alt="스크린샷 2026-12-27 230531" src="https://github.com/user-attachments/assets/c4e3a79a-0f2c-4a8a-af15-6134e5090028" />
+2. E2E 테스트
+https://youtu.be/4ZvSXJy6GAw
 
 - 실행일: 2026/12/27
 - 환경: 로컬 서버, Chromium
