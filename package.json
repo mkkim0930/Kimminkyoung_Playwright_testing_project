@@ -1,0 +1,19 @@
+{
+  "name": "nari-sakhwa-e2e",
+  "version": "1.0.0",
+  "description": "나리도서관 사석화 판정 · 수거 물품 처리 흐름 자동화 테스트 (Playwright)",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test --project=api",
+    "test:ui": "playwright test --project=ui",
+    "test:headed": "playwright test --project=ui --headed",
+    "report": "playwright show-report reports/html",
+    "install:browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5",
+    "ws": "^8.18.0"
+  }
+}
