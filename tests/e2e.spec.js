@@ -3,13 +3,7 @@ const { ADMIN_TOKEN, sendSeat, getPublicItems, resetSeat } = require('./helpers/
 
 const SEAT = '4-02';
 const PLACE = '5층 안내데스크';
-const VIDEO_SIZE = { width: 1280, height: 720 };
 
-test.use({
-  viewport: VIDEO_SIZE,
-  video: { mode: 'on', size: VIDEO_SIZE },
-  launchOptions: { slowMo: 500 },
-});
 
 test.beforeAll(async ({ request }) => {
   await resetSeat(request, SEAT);
