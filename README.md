@@ -24,8 +24,9 @@
 ## 실행 결과
 1. API 테스트
 <img width="922" height="286" alt="스크린샷 2026-12-27 230531" src="https://github.com/user-attachments/assets/c4e3a79a-0f2c-4a8a-af15-6134e5090028" />
-2. E2E 테스트
-https://youtu.be/4ZvSXJy6GAw
+
+2. E2E 테스트 영상
+https://youtu.be/mXBIXtaaMec
 
 - 실행일: 2026/12/27
 - 환경: 로컬 서버, Chromium
