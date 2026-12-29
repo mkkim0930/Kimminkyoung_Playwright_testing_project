@@ -19,6 +19,7 @@
 
 - 공용 함수: `tests/helpers/api.js`
 - 테스트 이름의 ID(`TC-Seat-01` 등)는 엑셀의 ID와 같습니다.
+- 테스트 케이스 및 요구사항: Playwright_자동화테스트_요구사항.xlsx
 
 ## 실행 결과
 1. API 테스트
